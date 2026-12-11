@@ -1,6 +1,6 @@
 'use strict';
 
-var index = require('./index-XuhnungH.js');
+var index = require('./index-BgDj8Y9c.js');
 
 const BcgovBeta = class {
     constructor(hostRef) {
