@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2.0.1 December 11, 2026
+- Fix bug caused by typography style sheet setting body element background color.
+
 ## 2.0.0 November 19, 2026
 
 - Remove the global focus-style override so the search button's focus indicator is visible.

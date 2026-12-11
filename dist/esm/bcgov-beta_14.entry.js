@@ -1,4 +1,4 @@
-import { r as registerInstance, a as getElement, h as h$2, H as Host, c as getAssetPath } from './index-BZP6FKJH.js';
+import { r as registerInstance, a as getElement, h as h$2, H as Host, c as getAssetPath } from './index-DkFTH8yt.js';
 
 const BcgovBeta = class {
     constructor(hostRef) {
